@@ -1,0 +1,4 @@
+Основные цвета проекта:
+Primary: #6750A4
+Secondary: #625B71
+Background: #FFFBFE
