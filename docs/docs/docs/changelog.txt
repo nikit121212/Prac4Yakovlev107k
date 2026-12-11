@@ -1,0 +1,4 @@
+Требования к проекту:
+- Android Studio
+- Git
+- GitHub аккаунт
