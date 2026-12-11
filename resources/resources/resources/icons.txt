@@ -1,0 +1,4 @@
+Список иконок:
+- ic_launcher.png
+- ic_notification.png
+- ic_settings.png
